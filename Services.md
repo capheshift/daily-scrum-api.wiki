@@ -5,11 +5,11 @@
 
 #### Users
 ```
-POST    /users/signup
-POST    /users/login
-POST    /users/logout
-GET     /users/find
-GET     /users/${id}/detail
+POST   /users/signup
+POST   /users/login
+POST   /users/logout
+GET    /users/find
+GET    /users/${id}/detail
 ```
 
 #### Tasks
