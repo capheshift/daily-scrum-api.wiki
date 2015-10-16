@@ -1,6 +1,6 @@
 #### Users
 ```javascript
-var UserSchema = new Schema({
+{
 	username: {
 		type: String,
 		unique: true,
@@ -41,15 +41,13 @@ var UserSchema = new Schema({
 	},
 	status: String,
 	salt: String
-}, {
-	collection: 'users'
-});
+};
 ```
 
 #### Task
 
 ```javascript
-var TaskSchema = new Schema({
+{
 	_userId: {
 		required: true,
 		type: Schema.Types.ObjectId,
@@ -71,15 +69,13 @@ var TaskSchema = new Schema({
 	},
 
 	estimation: Number
-}, {
-	collection: 'tasks'
-});
+};
 ```
 
 #### Projects
 
 ```javascript
-var ProjectSchema = new Schema({
+{
 	name: {
 		type: String,
 		require: true,
@@ -95,13 +91,13 @@ var ProjectSchema = new Schema({
 		type: Date,
 		default: Date.now
 	}
-});
+};
 ```
 
 #### UserProject
 
 ```javascript
-var UserProjectSchema = new Schema({
+{
 
 	_project: {
 		type: Schema.Types.ObjectId,
@@ -117,5 +113,5 @@ var UserProjectSchema = new Schema({
 		type: Date,
 		default: Date.now
 	}
-});
+};
 ```
