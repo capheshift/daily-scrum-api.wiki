@@ -19,6 +19,10 @@
 		require: true,
 		validate: [validatePassword, 'Password cannot be blank']
 	},
+	fullName: {
+		type: String,
+		default: 'Scrum Member'
+	},
 	firstname: {
 		type: String
 	},
