@@ -86,7 +86,7 @@
 		trim: true
 	},
 
-	scrumMaster: {
+	_scrumMaster: {
 		type: Schema.Types.ObjectId,
 		ref: 'Users'
 	},
